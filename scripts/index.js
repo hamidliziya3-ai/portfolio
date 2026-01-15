@@ -11,6 +11,10 @@ burger.addEventListener('click', () => {
    document.body.classList.toggle('active')
 })
 
+document.querySelectorAll('.header__link').forEach(link => {
+   link.addEventListener('click', () => document.body.classList.remove('active'))
+})
+
 
 
 
